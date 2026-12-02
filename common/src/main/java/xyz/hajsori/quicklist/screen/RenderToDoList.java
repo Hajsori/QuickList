@@ -50,7 +50,7 @@ public class RenderToDoList {
 
                 if (ing == null) {
                     ing = new ToDoIngredient(stacks, recipe.getAmount());
-                    y -= (int) (10 * 0.75 + 26);
+                    y -= (int) (10 * 0.75 + 8);
                 } else {
                     ing.addAmount(stacks.getFirst().getAmount());
                 }
